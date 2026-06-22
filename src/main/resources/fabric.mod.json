@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tool-bundles",
+	"version": "${version}",
+	"name": "Tool Bundles",
+	"description": "Bundles :3",
+	"authors": [
+		"_Mokus"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/tool-bundles",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tool-bundles/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "net.mokus.toolbundles.ToolBundles"
+		],
+		"fabric-datagen": [
+          "net.mokus.toolbundles.ToolBundlesDataGenerator"
+		],
+		"client": [
+			"net.mokus.toolbundles.ToolBundlesClient"
+		]
+	},
+	"mixins": [
+		"tool-bundles.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

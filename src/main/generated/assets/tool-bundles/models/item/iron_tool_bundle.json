@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tool-bundles:item/iron_tool_bundle"
+  }
+}

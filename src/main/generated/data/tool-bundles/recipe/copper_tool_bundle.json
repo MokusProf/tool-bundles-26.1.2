@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "minecraft:copper_ingot",
+    "Y": "minecraft:string"
+  },
+  "pattern": [
+    " Y ",
+    "X X",
+    "XXX"
+  ],
+  "result": {
+    "id": "tool-bundles:copper_tool_bundle"
+  }
+}

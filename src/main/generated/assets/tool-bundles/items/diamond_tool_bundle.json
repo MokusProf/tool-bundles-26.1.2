@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tool-bundles:item/diamond_tool_bundle"
+  }
+}

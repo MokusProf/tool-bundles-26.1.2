@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "tool-bundles:diamond_tool_bundle",
+  "result": {
+    "id": "tool-bundles:netherite_tool_bundle"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "tool-bundles:copper_tool_bundle",
+    "tool-bundles:gold_tool_bundle",
+    "tool-bundles:diamond_tool_bundle",
+    "tool-bundles:iron_tool_bundle",
+    "tool-bundles:netherite_tool_bundle"
+  ]
+}
